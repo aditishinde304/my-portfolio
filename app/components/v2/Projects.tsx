@@ -12,19 +12,6 @@ type Project = {
 
 const projects: Project[] = [
   {
-    id: "superrbook",
-    title: "Making learning more interactive and fun through thoughtful design",
-    description: (
-      <>
-        Owned and shipped product experiences that helped teachers and
-        students collaborate, learn, and engage more effectively.
-      </>
-    ),
-    image: "/Superr book.png",
-    alt: "Superrbook product mockup",
-    href: "/work/superrbook",
-  },
-  {
     id: "poll",
     title: "Making classroom participation more engaging",
     description: (
@@ -36,6 +23,19 @@ const projects: Project[] = [
     image: "/29894143-8e6b-48de-bb1c-4c8536376d0e (1).png",
     alt: "Poll experience mockup",
     href: "/work/poll-design",
+  },
+  {
+    id: "superrbook",
+    title: "Making learning more interactive and fun through thoughtful design",
+    description: (
+      <>
+        Owned and shipped product experiences that helped teachers and
+        students collaborate, learn, and engage more effectively.
+      </>
+    ),
+    image: "/Superr book.png",
+    alt: "Superrbook product mockup",
+    href: "/work/superrbook",
   },
   {
     id: "lms",
