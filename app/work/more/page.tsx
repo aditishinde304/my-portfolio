@@ -18,8 +18,8 @@ const projects: OldProject[] = [
     title: "Streamlining Supplier Evaluations",
     description:
       "A centralised platform for managing supplier evaluations at Exportify. It helps employees review applications, track supplier approvals and make informed decisions through a streamlined workflow.",
-    image: "/Final Dashboard Exportify.png",
-    alt: "Exportify supplier evaluation dashboard",
+    image: "/Exportify Laptop Mockup.png",
+    alt: "Exportify supplier evaluation dashboard shown on a laptop",
     href: "https://www.figma.com/proto/AiHEi3Be6tWA8tuF1ykshW/Exportfiy-Connect?page-id=0%3A1&node-id=1-18061&viewport=106%2C-3716%2C0.17&t=vQUy8z25kNXaAtSH-1&scaling=scale-down&content-scaling=fixed",
   },
   {
