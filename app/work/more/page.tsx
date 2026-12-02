@@ -14,6 +14,15 @@ type OldProject = {
 
 const projects: OldProject[] = [
   {
+    id: "exportify",
+    title: "Streamlining Supplier Evaluations",
+    description:
+      "A centralised platform for managing supplier evaluations at Exportify. It helps employees review applications, track supplier approvals and make informed decisions through a streamlined workflow.",
+    image: "/Final Dashboard Exportify.png",
+    alt: "Exportify supplier evaluation dashboard",
+    href: "https://www.figma.com/proto/AiHEi3Be6tWA8tuF1ykshW/Exportfiy-Connect?page-id=0%3A1&node-id=1-18061&viewport=106%2C-3716%2C0.17&t=vQUy8z25kNXaAtSH-1&scaling=scale-down&content-scaling=fixed",
+  },
+  {
     id: "homelygrub",
     title: "HomelyGrub",
     description:
@@ -73,7 +82,7 @@ export default function MoreWork() {
           More Work
         </h1>
         <p className="text-[18px]" style={{ color: "#666", marginTop: "0px" }}>
-          A few older projects from earlier in my journey.
+          A selection of other projects I&rsquo;ve worked on.
         </p>
       </div>
 
